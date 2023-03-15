@@ -1,1 +1,0 @@
-[![hackmd-github-sync-badge](https://hackmd.io/lnpVAHjgSsmwQEmlcPbp3A/badge)](https://hackmd.io/lnpVAHjgSsmwQEmlcPbp3A)
